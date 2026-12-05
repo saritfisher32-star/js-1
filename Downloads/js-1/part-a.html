@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>תרגיל JavaScript 1 - חלק א'</title>
+
+    <script>
+
+        // א1 - כרטיס ביקור
+
+        const fullName = "תמר פישר";
+        let age = 18;
+        const city = "בני ברק";
+        const isStudent = true;
+
+        console.log(`שמי ${fullName}, גילי ${age}, אני גרה ב${city}, האם אני תלמידה? ${isStudent}`);
+
+        age = age + 1;
+
+        console.log(`שמי ${fullName}, גילי ${age}, אני גרה ב${city}`);
+
+        // בדיקת שינוי const
+        // fullName = "רחל כהן";
+
+
+        // א2 - מה הטיפוס?
+
+        // ניחושים:
+        // 42 - Number
+        console.log(typeof 42);
+
+        // 3.14 - Number
+        console.log(typeof 3.14);
+
+        // "שלום" - String
+        console.log(typeof "שלום");
+
+        // true - Boolean
+        console.log(typeof true);
+
+        // undefined - undefined
+        console.log(typeof undefined);
+
+        // null - object
+        console.log(typeof null);
+
+
+        // בדיקת פעולות חשבון
+
+        // "5" + 3 - "53"
+        console.log("5" + 3);
+
+        // "5" - 3 - 2
+        console.log("5" - 3);
+
+        // "5" * "2" - 10
+        console.log("5" * "2");
+
+        // 7 / 2 - 3.5
+        console.log(7 / 2);
+
+
+        // א3 - נכון או לא נכון?
+
+        // ניחושים:
+        // true
+        console.log(5 == "5");
+
+        // false
+        console.log(5 === "5");
+
+        // true
+        console.log(0 == false);
+
+        // false
+        console.log(0 === false);
+
+        // true
+        console.log(null == undefined);
+
+        // false
+        console.log(null === undefined);
+
+        // false
+        console.log(NaN === NaN);
+
+        // true
+        console.log("a" === "a");
+
+
+        // בדיקת Boolean
+
+        // false
+        console.log(Boolean(0));
+
+        // false
+        console.log(Boolean(""));
+
+        // true
+        console.log(Boolean("0"));
+
+        // true
+        console.log(Boolean([]));
+
+        // false
+        console.log(Boolean(null));
+
+        // false
+        console.log(Boolean(undefined));
+
+        // true
+        console.log(Boolean("false"));
+
+        // true
+        console.log(Boolean(-1));
+
+
+        // עדיף להשתמש ב-=== כי הוא בודק גם את הערך וגם את הטיפוס,
+        // וכך נמנעות המרות טיפוסים אוטומטיות.
+
+    </script>
+</head>
+
+<body>
+    <h1>חלק א'</h1>
+    <p>פתחי את הקונסולה (F12) כדי לראות את התוצאות.</p>
+</body>
+</html>
